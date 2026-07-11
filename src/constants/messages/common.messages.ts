@@ -1,0 +1,16 @@
+export const COMMON_MESSAGES = {
+  SUCCESS: 'Success',
+  BAD_REQUEST: 'Bad Request',
+  INTERNAL_SERVER_ERROR: 'Something went wrong. Please try again later.',
+  UNAUTHORIZED: 'Unauthorized',
+  FORBIDDEN: 'Access denied',
+  NOT_FOUND: 'Resource not found',
+  CONFLICT: 'Conflict',
+  VALIDATION_FAILED: 'Validation failed',
+  ROUTE_NOT_FOUND: "Can't find {url} on this server!",
+  CAST_ERROR: 'Resource not found with id of {id}',
+  DUPLICATE_KEY: 'Duplicate field value entered: {keys}',
+  INVALID_TOKEN: 'Invalid token. Please log in again.',
+  TOKEN_EXPIRED: 'Your token has expired. Please log in again.',
+  CORS_ORIGIN_NOT_ALLOWED: 'Origin not allowed by CORS',
+} as const;
